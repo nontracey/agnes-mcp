@@ -1,0 +1,42 @@
+{
+  "name": "agnes-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Agnes AI API — text generation & reasoning, image generation & editing, video & audio-video generation, and multimodal understanding. Integrates all Agnes models with full configurable parameters (1M context, 4K video).",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "agnes-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test": "tsx --test tests/*.test.ts",
+    "test:chat": "tsx --test tests/chat.test.ts",
+    "test:vision": "tsx --test tests/vision.test.ts",
+    "test:image": "tsx --test tests/image.test.ts",
+    "test:video": "tsx --test tests/video.test.ts",
+    "test:models": "tsx --test tests/models.test.ts"
+  },
+  "keywords": [
+    "mcp",
+    "agnes-ai",
+    "sapiens-ai",
+    "openai-compatible",
+    "text-generation",
+    "image-generation",
+    "video-generation",
+    "multimodal"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "dotenv": "^16.4.7",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}
